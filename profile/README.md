@@ -28,7 +28,7 @@ Tools and web experiments built inside the studio and shared with the community.
 | :--- | :--- | :--- |
 | [**FrameDiff**](https://github.com/Flanor-Studio/FrameDiff) | Python | Local toolkit for recording, indexing, and visually comparing game builds across revisions, with playable route replay and CI verification. |
 | [**show-me**](https://github.com/Flanor-Studio/show-me) | Go | Turns AI agent sessions into low-cognitive-load offline HTML review reports for inspecting screenshots, file diffs, and research findings. |
-| [**landing-page**](https://github.com/Flanor-Studio/landing-page) | TypeScript · Three.js · Astro | The studio's interactive 3D WebGL portfolio at [**flanorstudio.ir**](https://flanorstudio.ir) — drive a Peykan around Flanor Island to explore our exhibits. |
+| [**landing&#8209;page**](https://github.com/Flanor-Studio/landing-page) | TypeScript · Three.js | The studio's interactive 3D WebGL portfolio at [**flanorstudio.ir**](https://flanorstudio.ir) — drive a Peykan around Flanor Island to explore our exhibits. |
 
 ---
 
